@@ -1,4 +1,4 @@
-# BookMyShow Capstone
+# BookMyShow Capstone Project
 
 A full-stack movie ticket booking and theatre management web application built with the MERN stack (**MongoDB**, **Express.js**, **React 18**, and **Node.js**). The platform supports three user roles—**Customers**, **Theatre Partners**, and **Administrators**—with interactive 120-seat auditorium selection, Stripe PaymentIntents checkout, and automated HTML email notifications.
 
@@ -147,3 +147,5 @@ The React app runs on `http://localhost:3000` and communicates with the Express 
 ## Deployment
 
 Production is deployed as a **single Render Web Service** using the companion deployment repository: [anupthakare/bookmyshow-deploy](https://github.com/anupthakare/bookmyshow-deploy). Express serves the compiled React build (`client/build`) alongside the `/api/*` endpoints from the same origin, while `app.use(cors())` supports cross-origin requests during local development.
+
+**Note:** The live Render URL along with `user`, `partner`, and `admin` demo credentials can be shared on request. Public registration (`/register`) assigns the `user` role by default for security. `partner` and `admin` roles are assigned directly in the MongoDB `users` collection.
